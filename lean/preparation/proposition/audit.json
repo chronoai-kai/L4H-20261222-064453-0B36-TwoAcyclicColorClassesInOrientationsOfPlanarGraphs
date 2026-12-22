@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Empty and singleton vertex types are allowed, as are disconnected graphs and digraphs having no arcs. Either class may be empty, as is customary for an at-most-two-color bound.",
+      "clause": "orientation",
+      "conclusion": "The vertex set admits a coloring with two colors. No vertex reaches itself by a positive-length directed walk within either of its two color classes.",
+      "definitions": "A simple underlying graph is formed by forgetting the orientation. A plane drawing consists of distinct planar points and continuous injective edge arcs with the given endpoints and disjoint interiors, avoiding all vertices.",
+      "dependencies": "The frozen exact input compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The underlying graph, continuous map and transitive closure definitions encode the entire statement.",
+      "hypotheses": "There are no pairs of opposite arcs. In particular loops are excluded. The underlying simple graph has a plane drawing, and no restriction on directed triangles or connectedness is added.",
+      "nonvacuity": "A cyclically oriented triangle is a planar orientation and has a directed cycle. Coloring one vertex differently from the other two makes each induced class acyclic, so the formulation includes cases where one color does not suffice.",
+      "quantifiers": "Every finite vertex type and every digraph on it are quantified. There is one coloring map for the entire digraph and every one of the two induced color classes is tested.",
+      "scope_and_credit": "The fixed Open Problem Garden note names Neumann-Lara and his 1985 technical report. Dreyer, Pinlou and Valicov page 2 restate the conjecture and identify Li and Mohar’s known restriction without directed triangles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty and singleton vertex types are allowed, as are disconnected graphs and digraphs having no arcs. Either class may be empty, as is customary for an at-most-two-color bound.",
+      "clause": "finite",
+      "conclusion": "The vertex set admits a coloring with two colors. No vertex reaches itself by a positive-length directed walk within either of its two color classes.",
+      "definitions": "A simple underlying graph is formed by forgetting the orientation. A plane drawing consists of distinct planar points and continuous injective edge arcs with the given endpoints and disjoint interiors, avoiding all vertices.",
+      "dependencies": "The frozen exact input compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The underlying graph, continuous map and transitive closure definitions encode the entire statement.",
+      "hypotheses": "There are no pairs of opposite arcs. In particular loops are excluded. The underlying simple graph has a plane drawing, and no restriction on directed triangles or connectedness is added.",
+      "nonvacuity": "A cyclically oriented triangle is a planar orientation and has a directed cycle. Coloring one vertex differently from the other two makes each induced class acyclic, so the formulation includes cases where one color does not suffice.",
+      "quantifiers": "Every finite vertex type and every digraph on it are quantified. There is one coloring map for the entire digraph and every one of the two induced color classes is tested.",
+      "scope_and_credit": "The fixed Open Problem Garden note names Neumann-Lara and his 1985 technical report. Dreyer, Pinlou and Valicov page 2 restate the conjecture and identify Li and Mohar’s known restriction without directed triangles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty and singleton vertex types are allowed, as are disconnected graphs and digraphs having no arcs. Either class may be empty, as is customary for an at-most-two-color bound.",
+      "clause": "drawing",
+      "conclusion": "The vertex set admits a coloring with two colors. No vertex reaches itself by a positive-length directed walk within either of its two color classes.",
+      "definitions": "A simple underlying graph is formed by forgetting the orientation. A plane drawing consists of distinct planar points and continuous injective edge arcs with the given endpoints and disjoint interiors, avoiding all vertices.",
+      "dependencies": "The frozen exact input compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The underlying graph, continuous map and transitive closure definitions encode the entire statement.",
+      "hypotheses": "There are no pairs of opposite arcs. In particular loops are excluded. The underlying simple graph has a plane drawing, and no restriction on directed triangles or connectedness is added.",
+      "nonvacuity": "A cyclically oriented triangle is a planar orientation and has a directed cycle. Coloring one vertex differently from the other two makes each induced class acyclic, so the formulation includes cases where one color does not suffice.",
+      "quantifiers": "Every finite vertex type and every digraph on it are quantified. There is one coloring map for the entire digraph and every one of the two induced color classes is tested.",
+      "scope_and_credit": "The fixed Open Problem Garden note names Neumann-Lara and his 1985 technical report. Dreyer, Pinlou and Valicov page 2 restate the conjecture and identify Li and Mohar’s known restriction without directed triangles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty and singleton vertex types are allowed, as are disconnected graphs and digraphs having no arcs. Either class may be empty, as is customary for an at-most-two-color bound.",
+      "clause": "parts",
+      "conclusion": "The vertex set admits a coloring with two colors. No vertex reaches itself by a positive-length directed walk within either of its two color classes.",
+      "definitions": "A simple underlying graph is formed by forgetting the orientation. A plane drawing consists of distinct planar points and continuous injective edge arcs with the given endpoints and disjoint interiors, avoiding all vertices.",
+      "dependencies": "The frozen exact input compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The underlying graph, continuous map and transitive closure definitions encode the entire statement.",
+      "hypotheses": "There are no pairs of opposite arcs. In particular loops are excluded. The underlying simple graph has a plane drawing, and no restriction on directed triangles or connectedness is added.",
+      "nonvacuity": "A cyclically oriented triangle is a planar orientation and has a directed cycle. Coloring one vertex differently from the other two makes each induced class acyclic, so the formulation includes cases where one color does not suffice.",
+      "quantifiers": "Every finite vertex type and every digraph on it are quantified. There is one coloring map for the entire digraph and every one of the two induced color classes is tested.",
+      "scope_and_credit": "The fixed Open Problem Garden note names Neumann-Lara and his 1985 technical report. Dreyer, Pinlou and Valicov page 2 restate the conjecture and identify Li and Mohar’s known restriction without directed triangles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty and singleton vertex types are allowed, as are disconnected graphs and digraphs having no arcs. Either class may be empty, as is customary for an at-most-two-color bound.",
+      "clause": "acyclic",
+      "conclusion": "The vertex set admits a coloring with two colors. No vertex reaches itself by a positive-length directed walk within either of its two color classes.",
+      "definitions": "A simple underlying graph is formed by forgetting the orientation. A plane drawing consists of distinct planar points and continuous injective edge arcs with the given endpoints and disjoint interiors, avoiding all vertices.",
+      "dependencies": "The frozen exact input compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The underlying graph, continuous map and transitive closure definitions encode the entire statement.",
+      "hypotheses": "There are no pairs of opposite arcs. In particular loops are excluded. The underlying simple graph has a plane drawing, and no restriction on directed triangles or connectedness is added.",
+      "nonvacuity": "A cyclically oriented triangle is a planar orientation and has a directed cycle. Coloring one vertex differently from the other two makes each induced class acyclic, so the formulation includes cases where one color does not suffice.",
+      "quantifiers": "Every finite vertex type and every digraph on it are quantified. There is one coloring map for the entire digraph and every one of the two induced color classes is tested.",
+      "scope_and_credit": "The fixed Open Problem Garden note names Neumann-Lara and his 1985 technical report. Dreyer, Pinlou and Valicov page 2 restate the conjecture and identify Li and Mohar’s known restriction without directed triangles.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "def29bce5b192cd8c793331d90058b4f8cb5c517457c7d22b829db5d4823f810",
+  "repository": "lean4human/L4H-20261222-064453-0B36-TwoAcyclicColorClassesInOrientationsOfPlanarGraphs",
+  "reviewer_operation": "site-review-R-X--3XRkuS9JCMwO_iaXD1igLH3lFxnhuOTVD9aJjI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The conjecture in the fixed Open Problem Garden note is about orientations of arbitrary finite simple planar graphs. The target excludes opposite arcs and thereby loops. The underlying simple graph joins endpoints of any directed arc. Planarity is expressed by an injective placement of vertices and continuous injective edge arcs from one endpoint to the other with no interior intersections with vertices or other edge interiors. This is the ordinary plane drawing condition. A map to two colors automatically partitions the vertices into possibly empty preimages. The transitive closure of adjacency on each induced subtype forbids every nonempty closed directed walk, equivalently every directed cycle. Both directed triangles and larger cycles are covered. The frozen Lean target compiled at trust zero with Lean 4.35.0 and warnings as errors.",
+  "source_digest": "822e1caac814c3e9416ef2ae428fe1038028fdd6cd4a87a1d5a3fbbd6823916b",
+  "target_id": "proposition"
+}

@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "an orientation of a simple planar graph",
+      "id": "orientation",
+      "lean_fragment": "∀ x y, D.Adj x y → ¬ D.Adj y x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "simple planar graph",
+      "id": "finite",
+      "lean_fragment": "∀ (V : Type) [Fintype V] (D : Digraph V)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "planar graph",
+      "id": "drawing",
+      "lean_fragment": "HasPlaneDrawing (SimpleGraph.fromRel D.Adj)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a partition of $ V(G) $ into $ \\{X_1,X_2\\} $",
+      "id": "parts",
+      "lean_fragment": "∃ c : V → Fin 2, ∀ i, AcyclicClass D {x | c x = i}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the graph induced by $ X_i $ is acyclic",
+      "id": "acyclic",
+      "lean_fragment": "∀ x : S, ¬ Relation.TransGen (fun u v : S => D.Adj u.val v.val) x x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-494a1ed894bbd262bf1da318104de0e04ad7fb97",
+  "reading": {
+    "en": {
+      "contribution": "Li and Mohar proved the bound when there are no directed triangles. This question allows directed triangles and asks for a coloring that breaks every directed cycle at once.",
+      "credit": "Víctor Neumann-Lara posed the conjecture in 1985. The Garden post by mdevos cites his Waterloo report. The drawing and two-color conventions follow @pyaf’s statement in Open Math Agents. Here the cycle condition uses the subtype of each color class.",
+      "motivation": "Can two colors force every directed cycle in a planar orientation to visit both colors?",
+      "statement": "Can the vertices of every orientation of a finite simple planar graph be colored with two colors so that each color class induces an acyclic digraph?",
+      "title": "Two acyclic color classes in orientations of planar graphs"
+    },
+    "zh": {
+      "contribution": "Li 和 Mohar 证明了没有有向三角形时两种颜色就够。本题允许有向三角形，要求用同一次着色使每个有向圈都出现两种颜色。",
+      "credit": "Víctor Neumann-Lara 于 1985 年提出此猜想。mdevos 在原帖中引用了他的滑铁卢大学技术报告。平面绘图和二着色的约定沿用 Open Math Agents 中 @pyaf 的题面。本题用每个颜色类的顶点子类型表达无有向圈的要求。",
+      "motivation": "给平面图的每条边定向之后，能否只用两种颜色给顶点着色，让每一个有向圈都经过两种颜色？",
+      "statement": "任给一个有限简单平面图的定向，能否用两种颜色给顶点着色，使每个颜色类诱导的有向图都不含有向圈？",
+      "title": "平面图定向的无单色有向圈二着色"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-064453-0B36-TwoAcyclicColorClassesInOrientationsOfPlanarGraphs",
+  "review_scope": {
+    "boundary_cases": "There is no connectivity restriction. The empty graph and isolated vertices are allowed. Color classes can be empty. A directed triangle is allowed and must receive both colors.",
+    "correspondence": {
+      "conclusion": "One map to Fin 2 works simultaneously for both induced subdigraphs.",
+      "correspondence": "Asymmetry excludes loops and opposite arcs. Symmetrizing gives the simple graph being oriented. The two fibers partition all vertices, allowing an unused color. Transitive closure on each fiber uses only arcs of the induced digraph. A nonempty closed directed walk contains a directed cycle and every directed cycle is such a walk.",
+      "definitions": "HasPlaneDrawing places vertices at distinct points and draws edges as simple continuous arcs with their prescribed unordered endpoints. Open arcs avoid every vertex and are pairwise disjoint. AcyclicClass excludes positive-length directed walks from a vertex to itself inside a class.",
+      "hypotheses": "Each edge receives exactly one direction. A color may be unused. Adjacent vertices may have the same color. Acyclicity forbids directed cycles of every length, including directed triangles.",
+      "reviewer": "site-review-R-X--3XRkuS9JCMwO_iaXD1igLH3lFxnhuOTVD9aJjI",
+      "scope": "No girth, degree, connectivity or order bound is imposed beyond finiteness. Directed triangles are included.",
+      "source_statement": "Can the vertices of every orientation of a finite simple planar graph be colored with two colors so that each color class induces an acyclic digraph?"
+    },
+    "dependencies": "Mathlib Digraph, SimpleGraph.fromRel, continuous maps on the unit interval, unordered vertex pairs and Relation.TransGen. The file defines HasPlaneDrawing and AcyclicClass.",
+    "domains": "All finite directed graphs whose arc relation is asymmetric and whose underlying undirected graph admits a plane drawing.",
+    "nonvacuity": "The cyclic orientation of a triangle is planar and a one-color assignment leaves a directed cycle. It tests the two-color condition.",
+    "preparer": "site-publication-494a1ed894bbd262bf1da318104de0e04ad7fb97",
+    "reviewer": "site-review-R-X--3XRkuS9JCMwO_iaXD1igLH3lFxnhuOTVD9aJjI",
+    "source_sha256": "822e1caac814c3e9416ef2ae428fe1038028fdd6cd4a87a1d5a3fbbd6823916b",
+    "target_digest": "d4b4618c3428a3f2828980875e86e96bf1a92265b29a51dd682eb3e331431f97"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Víctor Neumann-Lara"
+    ],
+    "locator": "Open Problem Garden 169, Conjecture",
+    "path": "README.md",
+    "prior_credit": "Víctor Neumann-Lara posed the conjecture in 1985. The Garden post by mdevos cites his Waterloo report. The drawing and two-color conventions follow @pyaf’s statement in Open Math Agents. Here the cycle condition uses the subtype of each color class.",
+    "revision": "494a1ed894bbd262bf1da318104de0e04ad7fb97",
+    "sha256": "822e1caac814c3e9416ef2ae428fe1038028fdd6cd4a87a1d5a3fbbd6823916b"
+  },
+  "source_digest": "822e1caac814c3e9416ef2ae428fe1038028fdd6cd4a87a1d5a3fbbd6823916b",
+  "sources": {
+    "README.md": {
+      "sha256": "822e1caac814c3e9416ef2ae428fe1038028fdd6cd4a87a1d5a3fbbd6823916b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.Digraph.Basic\nimport Mathlib.Combinatorics.SimpleGraph.Basic\nimport Mathlib.Topology.UnitInterval\nimport Mathlib.Topology.ContinuousMap.Basic\n\ndef HasPlaneDrawing {V : Type} (U : SimpleGraph V) : Prop :=\n  ∃ (p : V → ℝ × ℝ) (a : U.edgeSet → C(unitInterval, ℝ × ℝ)),\n    Function.Injective p ∧\n    (∀ e, Function.Injective (a e)) ∧\n    (∀ e, Sym2.map p e.val = s(a e 0, a e 1)) ∧\n    (∀ e (t : unitInterval), 0 < t → t < 1 → ∀ v, a e t ≠ p v) ∧\n    (∀ e f, e ≠ f → ∀ t u : unitInterval,\n      0 < t → t < 1 → 0 < u → u < 1 → a e t ≠ a f u)\n\ndef AcyclicClass {V : Type} (D : Digraph V) (S : Set V) : Prop :=\n  ∀ x : S, ¬ Relation.TransGen (fun u v : S => D.Adj u.val v.val) x x\n\ndef wishpool_target_prop : Prop :=\n  ∀ (V : Type) [Fintype V] (D : Digraph V),\n    (∀ x y, D.Adj x y → ¬ D.Adj y x) →\n    HasPlaneDrawing (SimpleGraph.fromRel D.Adj) →\n    ∃ c : V → Fin 2, ∀ i, AcyclicClass D {x | c x = i}\n",
+    "state": "preparing",
+    "target_digest": "d4b4618c3428a3f2828980875e86e96bf1a92265b29a51dd682eb3e331431f97"
+  },
+  "target_id": "proposition"
+}
