@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-064453-0B36-TwoAcyclicColorClassesInOrientationsOfPlanarGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d4b4618c3428a3f2828980875e86e96bf1a92265b29a51dd682eb3e331431f97",
+      "source": {
+        "revision": "494a1ed894bbd262bf1da318104de0e04ad7fb97",
+        "path": "README.md",
+        "sha256": "822e1caac814c3e9416ef2ae428fe1038028fdd6cd4a87a1d5a3fbbd6823916b",
+        "authors": [
+          "Víctor Neumann-Lara"
+        ],
+        "locator": "Open Problem Garden 169, Conjecture",
+        "prior_credit": "Víctor Neumann-Lara posed the conjecture in 1985. The Garden post by mdevos cites his Waterloo report. The drawing and two-color conventions follow @pyaf’s statement in Open Math Agents. Here the cycle condition uses the subtype of each color class."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can the vertices of every orientation of a finite simple planar graph be colored with two colors so that each color class induces an acyclic digraph?",
+          "title": "Two acyclic color classes in orientations of planar graphs",
+          "value": "Li and Mohar proved the bound when there are no directed triangles. This question allows directed triangles and asks for a coloring that breaks every directed cycle at once."
+        },
+        "zh": {
+          "statement": "任给一个有限简单平面图的定向，能否用两种颜色给顶点着色，使每个颜色类诱导的有向图都不含有向圈？",
+          "title": "平面图定向的无单色有向圈二着色",
+          "value": "Li 和 Mohar 证明了没有有向三角形时两种颜色就够。本题允许有向三角形，要求用同一次着色使每个有向圈都出现两种颜色。"
+        }
+      }
+    }
+  }
 }
